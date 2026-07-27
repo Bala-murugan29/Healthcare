@@ -1,0 +1,151 @@
+user_id,age,gender,height_cm,weight_kg_baseline,bmi_baseline,smoking_status,alcohol_use,family_history_diabetes,family_history_heart_disease,baseline_activity_level,primary_goal,signup_date
+U0001,23,Male,170.1,93.5,32.3,Former,Occasional,0,0,Sedentary,Better Sleep,2025-08-03
+U0002,62,Male,173.4,62.0,20.6,Never,Occasional,0,1,Sedentary,Diabetes Risk Reduction,2025-05-21
+U0003,55,Female,170.0,60.7,21.0,Former,Non-drinker,1,0,Active,Improve Cardiovascular Health,2025-09-24
+U0004,43,Female,167.1,86.6,31.0,Never,Regular,0,1,Lightly Active,Reduce Stress,2025-01-10
+U0005,42,Female,167.1,67.4,24.1,Never,Non-drinker,0,0,Sedentary,Reduce Stress,2025-03-08
+U0006,66,Female,165.3,85.6,31.3,Never,Non-drinker,0,1,Lightly Active,Reduce Stress,2025-02-24
+U0007,22,Male,176.6,71.8,23.0,Never,Regular,0,0,Active,General Wellness,2025-10-01
+U0008,57,Female,160.8,81.6,31.6,Current,Regular,0,0,Sedentary,Improve Cardiovascular Health,2025-03-15
+U0009,29,Male,188.1,90.5,25.6,Never,Non-drinker,0,0,Active,Reduce Stress,2025-01-27
+U0010,23,Male,169.0,74.7,26.2,Never,Occasional,0,0,Very Active,General Wellness,2025-09-29
+U0011,48,Male,173.0,95.9,32.0,Former,Occasional,1,0,Lightly Active,Diabetes Risk Reduction,2025-02-28
+U0012,73,Female,162.6,61.8,23.4,Former,Regular,0,0,Active,Reduce Stress,2025-07-23
+U0013,59,Male,170.9,60.6,20.7,Never,Occasional,1,0,Sedentary,Reduce Stress,2025-02-14
+U0014,61,Male,177.2,72.2,23.0,Never,Occasional,0,1,Very Active,Diabetes Risk Reduction,2025-06-08
+U0015,58,Female,154.5,64.5,27.0,Current,Occasional,0,0,Lightly Active,Reduce Stress,2025-02-09
+U0016,62,Male,169.9,51.8,17.9,Former,Occasional,0,0,Very Active,Diabetes Risk Reduction,2025-10-09
+U0017,47,Female,157.2,68.9,27.9,Former,Occasional,0,1,Lightly Active,Weight Management,2025-07-12
+U0018,25,Male,160.0,57.8,22.6,Current,Occasional,1,0,Sedentary,Better Sleep,2025-08-23
+U0019,65,Male,173.9,91.2,30.2,Former,Non-drinker,0,0,Sedentary,Weight Management,2025-09-02
+U0020,43,Male,167.6,44.9,16.0,Never,Regular,0,1,Active,Weight Management,2025-08-10
+U0021,46,Female,153.5,50.6,21.5,Never,Regular,0,1,Lightly Active,Better Sleep,2025-07-14
+U0022,39,Male,168.9,49.7,17.4,Never,Occasional,1,0,Sedentary,Improve Cardiovascular Health,2025-10-16
+U0023,28,Male,174.3,64.7,21.3,Former,Non-drinker,0,1,Active,Better Sleep,2025-03-16
+U0024,70,Male,162.7,69.1,26.1,Current,Non-drinker,0,0,Active,Better Sleep,2025-05-13
+U0025,62,Other,164.8,65.7,24.2,Never,Occasional,1,0,Lightly Active,Reduce Stress,2025-01-30
+U0026,54,Female,166.2,65.9,23.9,Never,Non-drinker,1,0,Lightly Active,Diabetes Risk Reduction,2025-03-17
+U0027,40,Female,162.8,64.4,24.3,Never,Regular,1,0,Sedentary,Diabetes Risk Reduction,2025-10-08
+U0028,64,Male,167.3,72.5,25.9,Current,Occasional,0,1,Active,Better Sleep,2025-11-07
+U0029,49,Other,163.4,54.6,20.4,Never,Occasional,0,0,Lightly Active,Improve Cardiovascular Health,2025-06-29
+U0030,43,Female,165.2,76.9,28.2,Never,Regular,0,1,Active,General Wellness,2025-06-07
+U0031,43,Female,157.8,69.7,28.0,Never,Occasional,1,0,Lightly Active,Weight Management,2025-09-05
+U0032,30,Male,172.4,79.5,26.7,Never,Occasional,0,0,Lightly Active,Reduce Stress,2025-02-16
+U0033,23,Male,177.4,86.6,27.5,Never,Occasional,1,0,Sedentary,Better Sleep,2025-05-01
+U0034,49,Male,187.1,92.2,26.3,Never,Occasional,0,0,Sedentary,Improve Cardiovascular Health,2025-03-01
+U0035,68,Female,159.6,87.0,34.2,Never,Occasional,0,1,Active,Reduce Stress,2025-10-23
+U0036,21,Male,173.3,73.9,24.6,Never,Occasional,1,0,Lightly Active,Improve Cardiovascular Health,2025-02-04
+U0037,66,Male,180.4,76.9,23.6,Never,Regular,0,0,Lightly Active,Improve Cardiovascular Health,2025-09-17
+U0038,65,Male,178.0,68.5,21.6,Never,Occasional,1,0,Very Active,Reduce Stress,2025-06-20
+U0039,33,Female,167.0,56.8,20.4,Never,Non-drinker,0,0,Very Active,Improve Cardiovascular Health,2025-06-23
+U0040,54,Male,174.1,58.8,19.4,Former,Occasional,0,1,Active,General Wellness,2025-02-02
+U0041,27,Female,154.2,49.9,21.0,Never,Occasional,0,0,Sedentary,Weight Management,2025-08-22
+U0042,61,Female,153.1,57.9,24.7,Never,Non-drinker,0,1,Lightly Active,Better Sleep,2025-09-04
+U0043,57,Female,148.0,58.1,26.5,Never,Non-drinker,0,0,Active,General Wellness,2025-07-30
+U0044,38,Male,176.6,78.7,25.2,Never,Occasional,0,0,Lightly Active,Improve Cardiovascular Health,2025-07-22
+U0045,21,Female,166.5,59.8,21.6,Never,Occasional,0,0,Sedentary,General Wellness,2025-09-26
+U0046,73,Female,160.3,74.6,29.0,Never,Regular,0,0,Active,General Wellness,2025-09-28
+U0047,43,Female,163.2,75.4,28.3,Current,Non-drinker,0,1,Lightly Active,Diabetes Risk Reduction,2025-09-08
+U0048,68,Male,176.1,75.3,24.3,Never,Non-drinker,0,1,Lightly Active,Improve Cardiovascular Health,2025-06-13
+U0049,56,Male,177.5,69.5,22.1,Never,Occasional,0,1,Very Active,General Wellness,2025-07-28
+U0050,62,Male,175.4,84.5,27.5,Never,Regular,0,0,Lightly Active,Diabetes Risk Reduction,2025-07-10
+U0051,61,Female,170.1,74.8,25.9,Never,Non-drinker,0,0,Lightly Active,General Wellness,2025-03-11
+U0052,29,Male,169.9,53.4,18.5,Never,Non-drinker,1,0,Lightly Active,Improve Cardiovascular Health,2025-09-04
+U0053,38,Male,177.2,77.5,24.7,Former,Non-drinker,1,0,Lightly Active,General Wellness,2024-12-31
+U0054,44,Male,174.3,79.5,26.2,Former,Occasional,0,0,Sedentary,Weight Management,2025-02-27
+U0055,46,Female,153.1,49.1,20.9,Never,Occasional,0,0,Active,Reduce Stress,2025-09-29
+U0056,20,Male,186.0,89.4,25.8,Never,Non-drinker,0,0,Active,Better Sleep,2025-08-08
+U0057,49,Female,159.9,47.2,18.5,Never,Non-drinker,0,1,Sedentary,Reduce Stress,2025-09-26
+U0058,26,Female,166.8,86.3,31.0,Never,Occasional,0,0,Lightly Active,Reduce Stress,2025-08-24
+U0059,60,Male,167.2,85.6,30.6,Former,Regular,0,0,Active,Weight Management,2025-07-20
+U0060,56,Female,153.7,56.4,23.9,Never,Occasional,0,0,Sedentary,Reduce Stress,2025-10-15
+U0061,70,Male,176.8,83.3,26.6,Never,Occasional,1,0,Lightly Active,Diabetes Risk Reduction,2025-11-27
+U0062,60,Female,155.8,38.8,16.0,Current,Non-drinker,0,0,Lightly Active,Better Sleep,2025-06-23
+U0063,38,Female,164.8,53.8,19.8,Never,Non-drinker,0,0,Active,Improve Cardiovascular Health,2025-03-18
+U0064,73,Female,161.2,61.5,23.7,Never,Non-drinker,1,0,Sedentary,Diabetes Risk Reduction,2025-08-12
+U0065,41,Male,178.2,64.1,20.2,Former,Occasional,1,1,Active,Weight Management,2025-01-18
+U0066,36,Female,167.6,79.3,28.2,Never,Regular,0,1,Lightly Active,Better Sleep,2025-07-19
+U0067,69,Female,158.4,85.3,34.0,Never,Regular,0,0,Lightly Active,Reduce Stress,2025-01-03
+U0068,39,Female,158.8,49.7,19.7,Never,Regular,0,0,Sedentary,Better Sleep,2025-09-06
+U0069,22,Female,155.6,51.4,21.2,Current,Regular,0,0,Lightly Active,Diabetes Risk Reduction,2025-05-17
+U0070,44,Male,173.0,78.0,26.1,Never,Regular,1,0,Lightly Active,Better Sleep,2025-02-23
+U0071,63,Male,174.3,98.0,32.3,Never,Non-drinker,0,0,Sedentary,Diabetes Risk Reduction,2025-11-11
+U0072,28,Male,173.2,58.5,19.5,Never,Non-drinker,0,0,Sedentary,Weight Management,2024-12-23
+U0073,44,Female,164.0,70.3,26.1,Never,Occasional,0,0,Sedentary,General Wellness,2025-07-20
+U0074,25,Male,185.3,114.0,33.2,Never,Occasional,0,0,Lightly Active,Reduce Stress,2025-06-01
+U0075,57,Male,157.0,43.3,17.6,Never,Non-drinker,1,0,Sedentary,Improve Cardiovascular Health,2025-04-14
+U0076,45,Female,159.9,49.2,19.2,Never,Regular,0,0,Very Active,Improve Cardiovascular Health,2025-04-09
+U0077,36,Female,153.1,54.1,23.1,Never,Occasional,0,1,Lightly Active,General Wellness,2025-11-24
+U0078,30,Male,177.1,71.1,22.7,Former,Occasional,1,0,Active,Reduce Stress,2025-01-16
+U0079,50,Female,160.0,73.4,28.7,Never,Non-drinker,1,0,Very Active,Reduce Stress,2025-04-16
+U0080,56,Male,162.7,69.1,26.1,Current,Non-drinker,0,1,Sedentary,Weight Management,2024-11-28
+U0081,71,Female,164.3,45.9,17.0,Never,Non-drinker,0,0,Active,Reduce Stress,2025-06-11
+U0082,42,Male,187.1,95.6,27.3,Never,Regular,0,0,Active,Diabetes Risk Reduction,2025-04-19
+U0083,27,Female,164.1,60.3,22.4,Former,Occasional,0,1,Lightly Active,Weight Management,2025-06-22
+U0084,65,Female,173.7,92.7,30.7,Current,Occasional,0,0,Lightly Active,Better Sleep,2025-01-07
+U0085,53,Female,174.5,67.5,22.2,Never,Non-drinker,0,0,Lightly Active,Better Sleep,2025-01-29
+U0086,57,Male,174.6,67.5,22.1,Current,Occasional,1,0,Sedentary,Diabetes Risk Reduction,2024-12-31
+U0087,23,Female,163.0,72.9,27.4,Never,Occasional,1,0,Lightly Active,Improve Cardiovascular Health,2025-05-30
+U0088,35,Male,172.7,84.8,28.4,Never,Occasional,1,0,Very Active,Better Sleep,2025-02-13
+U0089,61,Male,184.1,91.6,27.0,Current,Occasional,1,0,Very Active,General Wellness,2025-07-23
+U0090,65,Female,164.0,46.8,17.4,Never,Non-drinker,1,0,Sedentary,Weight Management,2025-06-15
+U0091,42,Male,187.1,96.0,27.4,Former,Regular,1,0,Active,General Wellness,2025-02-24
+U0092,63,Female,163.9,54.7,20.4,Never,Non-drinker,1,0,Lightly Active,General Wellness,2025-11-02
+U0093,65,Female,157.0,64.2,26.0,Former,Regular,0,0,Very Active,General Wellness,2025-03-15
+U0094,40,Male,187.2,65.2,18.6,Never,Non-drinker,0,0,Sedentary,Reduce Stress,2025-11-27
+U0095,69,Female,149.6,60.4,27.0,Never,Non-drinker,0,1,Very Active,General Wellness,2025-05-02
+U0096,34,Male,180.8,69.9,21.4,Never,Regular,0,0,Active,General Wellness,2025-06-09
+U0097,31,Female,159.2,48.7,19.2,Never,Non-drinker,0,0,Sedentary,Diabetes Risk Reduction,2025-06-12
+U0098,56,Male,175.5,86.9,28.2,Never,Occasional,0,0,Sedentary,Better Sleep,2025-06-03
+U0099,54,Female,173.6,78.6,26.1,Never,Occasional,0,0,Active,Better Sleep,2025-06-03
+U0100,25,Male,181.9,73.6,22.2,Never,Non-drinker,0,0,Sedentary,Reduce Stress,2025-07-05
+U0101,65,Male,166.8,87.7,31.5,Never,Occasional,0,0,Lightly Active,Improve Cardiovascular Health,2025-06-18
+U0102,29,Male,180.5,75.0,23.0,Never,Regular,1,0,Very Active,Diabetes Risk Reduction,2025-05-06
+U0103,63,Other,159.6,64.0,25.1,Former,Regular,1,1,Lightly Active,General Wellness,2025-02-23
+U0104,18,Female,160.3,67.3,26.2,Former,Occasional,0,1,Lightly Active,Reduce Stress,2025-05-12
+U0105,63,Female,163.1,59.1,22.2,Former,Occasional,0,0,Lightly Active,Improve Cardiovascular Health,2025-04-09
+U0106,62,Female,165.7,74.5,27.1,Never,Non-drinker,0,0,Sedentary,Better Sleep,2025-01-27
+U0107,62,Female,160.0,57.9,22.6,Current,Non-drinker,1,0,Very Active,Better Sleep,2024-12-01
+U0108,55,Female,168.4,65.6,23.1,Never,Non-drinker,1,0,Lightly Active,Reduce Stress,2025-10-23
+U0109,44,Male,174.5,94.8,31.1,Never,Regular,0,0,Sedentary,General Wellness,2025-03-14
+U0110,58,Female,162.0,53.3,20.3,Never,Regular,1,1,Sedentary,General Wellness,2025-09-10
+U0111,33,Female,177.6,50.5,16.0,Former,Occasional,0,1,Very Active,Diabetes Risk Reduction,2025-09-21
+U0112,62,Male,185.6,111.1,32.3,Never,Occasional,0,1,Sedentary,Diabetes Risk Reduction,2025-02-12
+U0113,49,Male,179.5,117.5,36.5,Never,Occasional,1,0,Active,General Wellness,2025-11-07
+U0114,44,Female,162.5,61.2,23.2,Current,Occasional,0,1,Active,Better Sleep,2025-01-23
+U0115,46,Male,167.9,45.9,16.3,Never,Occasional,0,0,Active,Reduce Stress,2025-02-20
+U0116,50,Female,161.7,61.7,23.6,Never,Occasional,0,0,Very Active,Better Sleep,2024-11-29
+U0117,20,Male,166.5,65.7,23.7,Current,Non-drinker,0,0,Active,Reduce Stress,2025-03-30
+U0118,25,Male,170.3,70.0,24.1,Never,Non-drinker,1,1,Very Active,General Wellness,2025-01-14
+U0119,31,Female,164.6,54.2,20.0,Never,Regular,1,0,Sedentary,Better Sleep,2025-10-20
+U0120,24,Male,183.1,92.6,27.6,Current,Occasional,0,1,Active,Reduce Stress,2025-01-07
+U0121,43,Male,179.3,88.0,27.4,Current,Regular,0,0,Lightly Active,Weight Management,2025-10-04
+U0122,56,Female,168.5,51.9,18.3,Never,Non-drinker,1,1,Lightly Active,General Wellness,2025-08-08
+U0123,55,Female,164.2,75.9,28.2,Never,Occasional,0,0,Active,Better Sleep,2025-10-16
+U0124,44,Male,175.5,105.5,34.3,Never,Non-drinker,1,0,Very Active,Better Sleep,2025-07-07
+U0125,66,Male,177.9,81.6,25.8,Never,Non-drinker,0,1,Active,Reduce Stress,2025-02-28
+U0126,50,Female,160.1,60.2,23.5,Never,Non-drinker,0,0,Lightly Active,Improve Cardiovascular Health,2025-08-25
+U0127,22,Other,167.6,68.4,24.4,Never,Non-drinker,1,0,Lightly Active,Reduce Stress,2025-02-01
+U0128,61,Female,151.0,63.3,27.8,Former,Regular,0,0,Lightly Active,General Wellness,2025-04-22
+U0129,50,Male,179.1,55.2,17.2,Former,Occasional,0,0,Lightly Active,Better Sleep,2025-04-14
+U0130,54,Male,163.9,69.1,25.7,Never,Occasional,0,0,Lightly Active,Weight Management,2024-12-20
+U0131,50,Male,185.3,79.8,23.2,Never,Occasional,0,0,Sedentary,Better Sleep,2025-06-26
+U0132,49,Male,177.6,105.1,33.3,Never,Occasional,0,0,Sedentary,Improve Cardiovascular Health,2025-07-28
+U0133,23,Female,167.4,67.9,24.2,Current,Occasional,0,1,Active,Better Sleep,2024-11-30
+U0134,49,Male,171.0,95.0,32.5,Never,Non-drinker,1,0,Lightly Active,Reduce Stress,2025-05-10
+U0135,63,Female,153.0,46.9,20.0,Never,Regular,1,0,Very Active,Weight Management,2025-04-19
+U0136,35,Female,144.2,57.5,27.7,Never,Regular,0,0,Lightly Active,General Wellness,2025-08-15
+U0137,52,Female,158.7,66.6,26.4,Never,Occasional,0,0,Sedentary,Improve Cardiovascular Health,2025-09-14
+U0138,19,Male,176.6,65.8,21.1,Former,Occasional,1,0,Sedentary,Diabetes Risk Reduction,2025-10-01
+U0139,37,Female,164.6,69.9,25.8,Former,Non-drinker,1,1,Sedentary,General Wellness,2025-09-11
+U0140,42,Female,158.6,76.6,30.5,Never,Regular,0,1,Very Active,Improve Cardiovascular Health,2025-09-21
+U0141,74,Female,164.8,63.9,23.5,Former,Occasional,0,0,Sedentary,Reduce Stress,2025-03-01
+U0142,30,Male,173.9,52.6,17.4,Current,Non-drinker,0,0,Lightly Active,Weight Management,2025-11-11
+U0143,33,Male,177.7,78.7,24.9,Never,Occasional,0,0,Very Active,Weight Management,2025-04-14
+U0144,41,Female,162.6,55.4,21.0,Never,Occasional,0,0,Very Active,Diabetes Risk Reduction,2024-12-16
+U0145,74,Male,167.6,65.9,23.5,Never,Occasional,0,0,Sedentary,General Wellness,2025-02-22
+U0146,66,Male,174.1,74.7,24.6,Former,Occasional,1,0,Sedentary,Weight Management,2025-07-06
+U0147,19,Female,164.1,46.7,17.3,Never,Occasional,1,0,Sedentary,Improve Cardiovascular Health,2025-11-11
+U0148,31,Female,166.0,48.9,17.7,Never,Non-drinker,1,0,Sedentary,Improve Cardiovascular Health,2025-01-28
+U0149,64,Female,157.9,67.7,27.2,Never,Regular,0,0,Sedentary,Better Sleep,2025-12-01
+U0150,21,Male,176.4,70.5,22.7,Current,Occasional,0,0,Lightly Active,Improve Cardiovascular Health,2025-03-25

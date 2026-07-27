@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | Vitalis Health</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dce9ff",
+                    "on-tertiary-container": "#818486",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#e5eeff",
+                    "on-primary-container": "#7c839b",
+                    "on-secondary-fixed": "#00201c",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-highest": "#d3e4fe",
+                    "outline": "#76777d",
+                    "tertiary-fixed": "#e0e3e5",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-background": "#0b1c30",
+                    "surface": "#f8f9ff",
+                    "inverse-primary": "#bec6e0",
+                    "on-primary-fixed": "#131b2e",
+                    "tertiary-container": "#191c1e",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "background": "#f8f9ff",
+                    "surface-bright": "#f8f9ff",
+                    "outline-variant": "#c6c6cd",
+                    "on-tertiary-fixed": "#191c1e",
+                    "secondary-fixed": "#62fae3",
+                    "on-secondary-container": "#007165",
+                    "on-surface-variant": "#45464d",
+                    "tertiary-fixed-dim": "#c4c7c9",
+                    "surface-tint": "#565e74",
+                    "primary-fixed": "#dae2fd",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#213145",
+                    "surface-container-low": "#eff4ff",
+                    "secondary-container": "#62fae3",
+                    "secondary": "#006b5f",
+                    "secondary-fixed-dim": "#3cddc7",
+                    "on-secondary-fixed-variant": "#005047",
+                    "on-tertiary-fixed-variant": "#444749",
+                    "primary-container": "#131b2e",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "tertiary": "#000000",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#d3e4fe",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#eaf1ff",
+                    "primary": "#000000",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "md": "24px",
+                    "margin": "32px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "xl": "80px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        }
+        
+        .glass-input {
+            background: rgba(255, 255, 255, 0.4);
+            border: 1px solid rgba(118, 119, 125, 0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .glass-input:focus {
+            background: rgba(255, 255, 255, 0.8);
+            border-color: #006b5f; /* Teal secondary color */
+            box-shadow: 0 0 0 4px rgba(98, 250, 227, 0.2);
+            outline: none;
+        }
+
+        .bg-blob {
+            filter: blur(80px);
+            z-index: -1;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            background-color: #f8f9ff;
+            overflow: hidden;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex items-center justify-center font-body-md text-on-background p-margin">
+<!-- Ambient Animated Background Elements -->
+<div class="fixed inset-0 overflow-hidden pointer-events-none">
+<div class="absolute top-[-10%] left-[-5%] w-[50%] h-[50%] bg-surface-container-high rounded-full bg-blob opacity-60"></div>
+<div class="absolute bottom-[-15%] right-[-10%] w-[60%] h-[60%] bg-secondary-container/30 rounded-full bg-blob opacity-40"></div>
+<div class="absolute top-[20%] right-[10%] w-[30%] h-[30%] bg-primary-fixed rounded-full bg-blob opacity-30"></div>
+<!-- Background Imagery -->
+<div class="absolute inset-0 opacity-10 mix-blend-overlay" data-alt="A sophisticated medical-themed background with abstract macro shots of crystalline structures and soft, blurred healthcare imagery. The lighting is bright and high-key, featuring a calming palette of light blues and sterile whites with subtle teal gradients. The mood is clinical yet warm and trustworthy, capturing a sense of cutting-edge biotechnology and premium patient care environments." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOJtxY3jT4WEQRl9EUiGzHEWDR4pny0taEV_chykMD1w10voKYLQPXu80SUBDm3a4ltsaXslMZ6R_d22s39PI6ESqLwoirR7sFuYsbUsIUUiRNDZA4Sm-IUO4A5DNqNJH9vWNdThpOYsEkCG9e9u9wUe8pWAvnZHIikzxME5tZU916ysBsWvqPZ9bt2Xw7rk1MpjVlPO0gugIJ0-31tGlWZKyD5wufCZv7tmo-osuE3N_yd0iqdBCUE1JocyUEsLJRyFexb9HRJd73')">
+</div>
+</div>
+<!-- Main Login Container -->
+<main class="w-full max-w-[480px] z-10">
+<!-- Central Glass Card -->
+<div class="glass-panel p-lg rounded-xl flex flex-col gap-md">
+<!-- Logo & Brand Branding -->
+<header class="flex flex-col items-center text-center gap-xs">
+<div class="flex items-center gap-xs text-primary">
+<span class="material-symbols-outlined text-[32px]">monitor_heart</span>
+<h1 class="font-headline-md text-headline-md tracking-tight">Vitalis Health</h1>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant">Sign in to your patient portal</p>
+</header>
+<!-- Login Form -->
+<form action="#" class="flex flex-col gap-md" method="POST">
+<!-- Email Field -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-sm text-label-sm px-xs text-on-surface-variant" for="email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant/60">mail</span>
+<input class="glass-input w-full pl-xl pr-md py-sm rounded-lg font-body-md text-body-md placeholder:text-on-surface-variant/40" id="email" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-xs">
+<div class="flex justify-between items-center px-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="password">Password</label>
+<a class="font-label-sm text-label-sm text-secondary hover:underline transition-all" href="#">Forgot password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant/60">lock</span>
+<input class="glass-input w-full pl-xl pr-md py-sm rounded-lg font-body-md text-body-md placeholder:text-on-surface-variant/40" id="password" name="password" placeholder="â¢â¢â¢â¢â¢â¢â¢â¢" required="" type="password"/>
+<button class="absolute right-sm top-1/2 -translate-y-1/2 text-on-surface-variant/60 hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</div>
+<!-- Remember Me -->
+<div class="flex items-center gap-xs px-xs">
+<input class="w-4 h-4 rounded border-outline-variant text-secondary focus:ring-secondary/20" id="remember" type="checkbox"/>
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="remember">Remember me for 30 days</label>
+</div>
+<!-- Sign In Button -->
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-sm rounded-lg shadow-lg active:scale-[0.98] transition-all duration-300" type="submit">
+                    Sign In
+                </button>
+<!-- SSO Alternatives -->
+<div class="relative flex items-center py-base">
+<div class="flex-grow border-t border-outline-variant/30"></div>
+<span class="flex-shrink mx-md font-label-sm text-label-sm text-on-surface-variant/50">or continue with</span>
+<div class="flex-grow border-t border-outline-variant/30"></div>
+</div>
+<div class="grid grid-cols-2 gap-sm">
+<button class="glass-panel py-sm rounded-lg flex items-center justify-center gap-xs hover:bg-white/90 transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">medical_services</span>
+<span class="font-label-sm text-label-sm">Provider ID</span>
+</button>
+<button class="glass-panel py-sm rounded-lg flex items-center justify-center gap-xs hover:bg-white/90 transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">fingerprint</span>
+<span class="font-label-sm text-label-sm">Biometrics</span>
+</button>
+</div>
+</form>
+<!-- Footer within Card -->
+<footer class="mt-base text-center">
+<p class="font-label-md text-label-md text-on-surface-variant">
+                    New to Vitalis? 
+                    <a class="text-secondary font-bold hover:underline ml-xs" href="#">Create an Account</a>
+</p>
+</footer>
+</div>
+<!-- System Status Indicator (Micro-interaction) -->
+<div class="mt-md flex justify-center items-center gap-xs text-on-surface-variant/40">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest">Secure Cloud Gateway Active</span>
+</div>
+</main>
+<!-- Global Footer Component (Filtered for Shell Relevance) -->
+<footer class="fixed bottom-0 w-full flex flex-col md:flex-row justify-between items-center px-margin py-md gap-base text-on-surface-variant/60 font-label-sm text-label-sm pointer-events-none">
+<div class="pointer-events-auto">Â© 2024 Vitalis Medical Group. All rights reserved.</div>
+<div class="flex gap-md pointer-events-auto">
+<a class="hover:text-primary transition-colors cursor-pointer" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors cursor-pointer" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors cursor-pointer" href="#">Help Center</a>
+</div>
+</footer>
+<script>
+        // Simple interactivity for the password toggle
+        document.querySelector('button[type="button"] .material-symbols-outlined').parentElement.addEventListener('click', function() {
+            const input = document.getElementById('password');
+            const icon = this.querySelector('.material-symbols-outlined');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.textContent = 'visibility_off';
+            } else {
+                input.type = 'password';
+                icon.textContent = 'visibility';
+            }
+        });
+
+        // Background parallax effect
+        document.addEventListener('mousemove', (e) => {
+            const blobs = document.querySelectorAll('.bg-blob');
+            const x = (e.clientX / window.innerWidth) * 20;
+            const y = (e.clientY / window.innerHeight) * 20;
+            
+            blobs.forEach((blob, index) => {
+                const speed = (index + 1) * 0.5;
+                blob.style.transform = `translate(${x * speed}px, ${y * speed}px)`;
+            });
+        });
+    </script>
+</body></html>

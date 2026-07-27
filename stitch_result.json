@@ -1,0 +1,471 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"projectId\":\"13525019308318242705\",\"sessionId\":\"12852692762260709187\",\"outputComponents\":[{\"designSystem\":{\"name\":\"assets/567d13b676eb4c71bef2b22cb4943021\",\"designSystem\":{\"displayName\":\"Aura Health\",\"styleGuidelines\":\"## Brand & Style\\n\\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \\n\\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \\\"clinical\\\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\\n\\n## Layout & Spacing\\n\\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \\n\\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\\n- **Margins:** Desktop layouts utilize 32px external margins to give the \\\"glass\\\" containers breathing room.\\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \\\"floating\\\" clusters to emphasize the translucency of the materials.\\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\\n\\n## Elevation & Depth\\n\\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\\n\\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\\n3.  **Outlines:** \\\"Inner-glow\\\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \\\"weight.\\\"\\n\\n## Components\\n\\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\\n- **Chips/Badges:** Used for status indicators (e.g., \\\"Confirmed,\\\" \\\"Pending\\\"). They use highly desaturated versions of the status color with high-saturation text for readability.\\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\\n- **Health-Specific Components:** \\n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"INTER\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0f172a\",\"headlineFont\":\"INTER\",\"bodyFont\":\"INTER\",\"labelFont\":\"INTER\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#bec6e0\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#7c839b\",\"on_primary_fixed\":\"#131b2e\",\"on_primary_fixed_variant\":\"#3f465c\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#007165\",\"on_secondary_fixed\":\"#00201c\",\"on_secondary_fixed_variant\":\"#005047\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#45464d\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#818486\",\"on_tertiary_fixed\":\"#191c1e\",\"on_tertiary_fixed_variant\":\"#444749\",\"outline\":\"#76777d\",\"outline_variant\":\"#c6c6cd\",\"primary\":\"#000000\",\"primary_container\":\"#131b2e\",\"primary_fixed\":\"#dae2fd\",\"primary_fixed_dim\":\"#bec6e0\",\"secondary\":\"#006b5f\",\"secondary_container\":\"#62fae3\",\"secondary_fixed\":\"#62fae3\",\"secondary_fixed_dim\":\"#3cddc7\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#565e74\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#000000\",\"tertiary_container\":\"#191c1e\",\"tertiary_fixed\":\"#e0e3e5\",\"tertiary_fixed_dim\":\"#c4c7c9\"},\"designMd\":\"---\\nname: Aura Health\\ncolors:\\n  surface: '#f8f9ff'\\n  surface-dim: '#cbdbf5'\\n  surface-bright: '#f8f9ff'\\n  surface-container-lowest: '#ffffff'\\n  surface-container-low: '#eff4ff'\\n  surface-container: '#e5eeff'\\n  surface-container-high: '#dce9ff'\\n  surface-container-highest: '#d3e4fe'\\n  on-surface: '#0b1c30'\\n  on-surface-variant: '#45464d'\\n  inverse-surface: '#213145'\\n  inverse-on-surface: '#eaf1ff'\\n  outline: '#76777d'\\n  outline-variant: '#c6c6cd'\\n  surface-tint: '#565e74'\\n  primary: '#000000'\\n  on-primary: '#ffffff'\\n  primary-container: '#131b2e'\\n  on-primary-container: '#7c839b'\\n  inverse-primary: '#bec6e0'\\n  secondary: '#006b5f'\\n  on-secondary: '#ffffff'\\n  secondary-container: '#62fae3'\\n  on-secondary-container: '#007165'\\n  tertiary: '#000000'\\n  on-tertiary: '#ffffff'\\n  tertiary-container: '#191c1e'\\n  on-tertiary-container: '#818486'\\n  error: '#ba1a1a'\\n  on-error: '#ffffff'\\n  error-container: '#ffdad6'\\n  on-error-container: '#93000a'\\n  primary-fixed: '#dae2fd'\\n  primary-fixed-dim: '#bec6e0'\\n  on-primary-fixed: '#131b2e'\\n  on-primary-fixed-variant: '#3f465c'\\n  secondary-fixed: '#62fae3'\\n  secondary-fixed-dim: '#3cddc7'\\n  on-secondary-fixed: '#00201c'\\n  on-secondary-fixed-variant: '#005047'\\n  tertiary-fixed: '#e0e3e5'\\n  tertiary-fixed-dim: '#c4c7c9'\\n  on-tertiary-fixed: '#191c1e'\\n  on-tertiary-fixed-variant: '#444749'\\n  background: '#f8f9ff'\\n  on-background: '#0b1c30'\\n  surface-variant: '#d3e4fe'\\ntypography:\\n  headline-xl:\\n    fontFamily: Inter\\n    fontSize: 48px\\n    fontWeight: '700'\\n    lineHeight: '1.1'\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: Inter\\n    fontSize: 32px\\n    fontWeight: '600'\\n    lineHeight: '1.2'\\n    letterSpacing: -0.01em\\n  headline-lg-mobile:\\n    fontFamily: Inter\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: '1.2'\\n  headline-md:\\n    fontFamily: Inter\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: '1.3'\\n  body-lg:\\n    fontFamily: Inter\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: '1.6'\\n  body-md:\\n    fontFamily: Inter\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: '1.6'\\n  label-md:\\n    fontFamily: Inter\\n    fontSize: 14px\\n    fontWeight: '500'\\n    lineHeight: '1.2'\\n    letterSpacing: 0.01em\\n  label-sm:\\n    fontFamily: Inter\\n    fontSize: 12px\\n    fontWeight: '600'\\n    lineHeight: '1.2'\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  base: 8px\\n  xs: 4px\\n  sm: 12px\\n  md: 24px\\n  lg: 48px\\n  xl: 80px\\n  gutter: 24px\\n  margin: 32px\\n---\\n\\n## Brand & Style\\n\\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \\n\\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \\\"clinical\\\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\\n\\n## Colors\\n\\nThe palette is rooted in medical stability and digital freshness.\\n\\n- **Primary (Deep Medical Blue):** Used for typography, high-priority actions, and brand identification. It provides the necessary contrast and authoritative grounding for the system.\\n- **Secondary (Soft Teal):** Represents health, vitality, and healing. Used for success states, active indicators, and secondary buttons.\\n- **Tertiary (Clean White/Mist):** The base for glass surfaces and backgrounds, ensuring the UI remains bright and legible.\\n- **Neutral (Slate):** Handles supporting text, borders, and disabled states.\\n\\nGlass effect backgrounds should utilize a 70-85% opacity version of the background color with a saturation boost to ensure the blur feels \\\"alive.\\\"\\n\\n## Typography\\n\\nThe design system utilizes **Inter** for all applications. It was chosen for its exceptional legibility in medical data contexts and its neutral, systematic character.\\n\\n- **Headlines:** Use tighter letter spacing and heavier weights to create a strong hierarchy.\\n- **Body Text:** Generous line heights are maintained to ensure ease of reading for complex medical information.\\n- **Labels:** Used for metadata, button text, and micro-copy, often employing a slightly heavier weight to maintain visibility against glass surfaces.\\n\\n## Layout & Spacing\\n\\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \\n\\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\\n- **Margins:** Desktop layouts utilize 32px external margins to give the \\\"glass\\\" containers breathing room.\\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \\\"floating\\\" clusters to emphasize the translucency of the materials.\\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\\n\\n## Elevation & Depth\\n\\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\\n\\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\\n3.  **Outlines:** \\\"Inner-glow\\\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \\\"weight.\\\"\\n\\n## Shapes\\n\\nThe shape language is **Rounded (Level 2)**. \\n\\n- **Cards/Panels:** Use 1rem (16px) corner radius to evoke a soft, approachable feel.\\n- **Interactive Elements:** Buttons and input fields follow the 0.5rem (8px) base radius.\\n- **Containers:** Large background sections or page wrappers use 1.5rem (24px) to create a \\\"nesting\\\" effect that feels intentional and high-end. \\nAvoid sharp corners entirely to maintain the \\\"organic healthcare\\\" aesthetic.\\n\\n## Components\\n\\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\\n- **Chips/Badges:** Used for status indicators (e.g., \\\"Confirmed,\\\" \\\"Pending\\\"). They use highly desaturated versions of the status color with high-saturation text for readability.\\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\\n- **Health-Specific Components:** \\n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0f172a\",\"overrideSecondaryColor\":\"#2dd4bf\",\"overrideTertiaryColor\":\"#f8fafc\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.6\"},\"body-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.6\"},\"headline-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"Inter\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\"},\"headline-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.3\"},\"headline-xl\":{\"fontFamily\":\"Inter\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"1.1\",\"letterSpacing\":\"-0.02em\"},\"label-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"0.01em\"},\"label-sm\":{\"fontFamily\":\"Inter\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\"}},\"spacing\":{\"base\":\"8px\",\"gutter\":\"24px\",\"lg\":\"48px\",\"margin\":\"32px\",\"md\":\"24px\",\"sm\":\"12px\",\"xl\":\"80px\",\"xs\":\"4px\"},\"headlineFontFamily\":\"Inter\",\"bodyFontFamily\":\"Inter\",\"labelFontFamily\":\"Inter\"}},\"version\":\"1\"}},{\"design\":{\"screens\":[{\"screenshot\":{\"name\":\"projects/13525019308318242705/files/6ecabad8362e44bca2908e9469e5f7d5\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLsRjb56uNxtuH_MRyf-GEc007EFrKY5RR2AMyZcJ4DRjWIskz0O8LmZgpJivv7t_S6nvrn5FVLgN7WSM-s_4Q58D_bueO7YctdG87fb2sImEcAP9pyxW5rS7QiBafQko8_ifR_h__5BZA7SRoN4F9ZdTOu83gniweekWTlqiL4jn3bm5N26dHbsJHzCGJ3rafYVmhzguiX681WSWbR9IhBe4ivpouJTLcJjgniJ-FC5INwh5ceryJBRsrTD\"},\"htmlCode\":{\"name\":\"projects/13525019308318242705/files/6f6890c2d6e04b18a3dc4260b6ebd7d6\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzVlMGM1YjhhMGVlMDRiMjBhYTE3MGY3NDY5ZTI2NDVlEgsSBxCw5f3lvgsYAZIBJAoKcHJvamVjdF9pZBIWQhQxMzUyNTAxOTMwODMxODI0MjcwNQ&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"beef0aa758ff4800ac1ed2e6243faeed\",\"generatedBy\":\"figaro_agent\",\"width\":\"780\",\"height\":\"1768\",\"title\":\"Aura Health Login\",\"prompt\":\"Create a premium healthcare login page with a modern glassmorphism aesthetic. \\nThe screen should feature:\\n- A soft, blurred medical-themed background (abstract medical imagery or soft blue/teal gradients).\\n- A central glass card (frosted glass effect with backdrop-blur, thin white border, and soft shadow).\\n- Clear branding/logo at the top of the card.\\n- Input fields for 'Email' and 'Password' with a consistent glass style.\\n- A primary 'Sign In' button with a vibrant healthcare blue color.\\n- 'Forgot Password?' and 'Create an Account' links.\\n- High-end typography using the Aura Health design system.\",\"name\":\"projects/13525019308318242705/screens/beef0aa758ff4800ac1ed2e6243faeed\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"INTER\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0f172a\",\"headlineFont\":\"INTER\",\"bodyFont\":\"INTER\",\"labelFont\":\"INTER\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#bec6e0\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#7c839b\",\"on_primary_fixed\":\"#131b2e\",\"on_primary_fixed_variant\":\"#3f465c\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#007165\",\"on_secondary_fixed\":\"#00201c\",\"on_secondary_fixed_variant\":\"#005047\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#45464d\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#818486\",\"on_tertiary_fixed\":\"#191c1e\",\"on_tertiary_fixed_variant\":\"#444749\",\"outline\":\"#76777d\",\"outline_variant\":\"#c6c6cd\",\"primary\":\"#000000\",\"primary_container\":\"#131b2e\",\"primary_fixed\":\"#dae2fd\",\"primary_fixed_dim\":\"#bec6e0\",\"secondary\":\"#006b5f\",\"secondary_container\":\"#62fae3\",\"secondary_fixed\":\"#62fae3\",\"secondary_fixed_dim\":\"#3cddc7\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#565e74\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#000000\",\"tertiary_container\":\"#191c1e\",\"tertiary_fixed\":\"#e0e3e5\",\"tertiary_fixed_dim\":\"#c4c7c9\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0f172a\",\"overrideSecondaryColor\":\"#2dd4bf\",\"overrideTertiaryColor\":\"#f8fafc\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.6\"},\"body-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.6\"},\"headline-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"Inter\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\"},\"headline-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.3\"},\"headline-xl\":{\"fontFamily\":\"Inter\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"1.1\",\"letterSpacing\":\"-0.02em\"},\"label-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"0.01em\"},\"label-sm\":{\"fontFamily\":\"Inter\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\"}},\"spacing\":{\"base\":\"8px\",\"gutter\":\"24px\",\"lg\":\"48px\",\"margin\":\"32px\",\"md\":\"24px\",\"sm\":\"12px\",\"xl\":\"80px\",\"xs\":\"4px\"},\"headlineFontFamily\":\"Inter\",\"bodyFontFamily\":\"Inter\",\"labelFontFamily\":\"Inter\"},\"deviceType\":\"MOBILE\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/567d13b676eb4c71bef2b22cb4943021\",\"designSystem\":{\"displayName\":\"Aura Health\",\"styleGuidelines\":\"## Brand & Style\\n\\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \\n\\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \\\"clinical\\\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\\n\\n## Layout & Spacing\\n\\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \\n\\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\\n- **Margins:** Desktop layouts utilize 32px external margins to give the \\\"glass\\\" containers breathing room.\\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \\\"floating\\\" clusters to emphasize the translucency of the materials.\\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\\n\\n## Elevation & Depth\\n\\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\\n\\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\\n3.  **Outlines:** \\\"Inner-glow\\\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \\\"weight.\\\"\\n\\n## Components\\n\\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\\n- **Chips/Badges:** Used for status indicators (e.g., \\\"Confirmed,\\\" \\\"Pending\\\"). They use highly desaturated versions of the status color with high-saturation text for readability.\\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\\n- **Health-Specific Components:** \\n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.\",\"theme\":{\"colorMode\":\"LIGHT\",\"font\":\"INTER\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#0f172a\",\"headlineFont\":\"INTER\",\"bodyFont\":\"INTER\",\"labelFont\":\"INTER\",\"namedColors\":{\"background\":\"#f8f9ff\",\"error\":\"#ba1a1a\",\"error_container\":\"#ffdad6\",\"inverse_on_surface\":\"#eaf1ff\",\"inverse_primary\":\"#bec6e0\",\"inverse_surface\":\"#213145\",\"on_background\":\"#0b1c30\",\"on_error\":\"#ffffff\",\"on_error_container\":\"#93000a\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#7c839b\",\"on_primary_fixed\":\"#131b2e\",\"on_primary_fixed_variant\":\"#3f465c\",\"on_secondary\":\"#ffffff\",\"on_secondary_container\":\"#007165\",\"on_secondary_fixed\":\"#00201c\",\"on_secondary_fixed_variant\":\"#005047\",\"on_surface\":\"#0b1c30\",\"on_surface_variant\":\"#45464d\",\"on_tertiary\":\"#ffffff\",\"on_tertiary_container\":\"#818486\",\"on_tertiary_fixed\":\"#191c1e\",\"on_tertiary_fixed_variant\":\"#444749\",\"outline\":\"#76777d\",\"outline_variant\":\"#c6c6cd\",\"primary\":\"#000000\",\"primary_container\":\"#131b2e\",\"primary_fixed\":\"#dae2fd\",\"primary_fixed_dim\":\"#bec6e0\",\"secondary\":\"#006b5f\",\"secondary_container\":\"#62fae3\",\"secondary_fixed\":\"#62fae3\",\"secondary_fixed_dim\":\"#3cddc7\",\"surface\":\"#f8f9ff\",\"surface_bright\":\"#f8f9ff\",\"surface_container\":\"#e5eeff\",\"surface_container_high\":\"#dce9ff\",\"surface_container_highest\":\"#d3e4fe\",\"surface_container_low\":\"#eff4ff\",\"surface_container_lowest\":\"#ffffff\",\"surface_dim\":\"#cbdbf5\",\"surface_tint\":\"#565e74\",\"surface_variant\":\"#d3e4fe\",\"tertiary\":\"#000000\",\"tertiary_container\":\"#191c1e\",\"tertiary_fixed\":\"#e0e3e5\",\"tertiary_fixed_dim\":\"#c4c7c9\"},\"designMd\":\"---\\nname: Aura Health\\ncolors:\\n  surface: '#f8f9ff'\\n  surface-dim: '#cbdbf5'\\n  surface-bright: '#f8f9ff'\\n  surface-container-lowest: '#ffffff'\\n  surface-container-low: '#eff4ff'\\n  surface-container: '#e5eeff'\\n  surface-container-high: '#dce9ff'\\n  surface-container-highest: '#d3e4fe'\\n  on-surface: '#0b1c30'\\n  on-surface-variant: '#45464d'\\n  inverse-surface: '#213145'\\n  inverse-on-surface: '#eaf1ff'\\n  outline: '#76777d'\\n  outline-variant: '#c6c6cd'\\n  surface-tint: '#565e74'\\n  primary: '#000000'\\n  on-primary: '#ffffff'\\n  primary-container: '#131b2e'\\n  on-primary-container: '#7c839b'\\n  inverse-primary: '#bec6e0'\\n  secondary: '#006b5f'\\n  on-secondary: '#ffffff'\\n  secondary-container: '#62fae3'\\n  on-secondary-container: '#007165'\\n  tertiary: '#000000'\\n  on-tertiary: '#ffffff'\\n  tertiary-container: '#191c1e'\\n  on-tertiary-container: '#818486'\\n  error: '#ba1a1a'\\n  on-error: '#ffffff'\\n  error-container: '#ffdad6'\\n  on-error-container: '#93000a'\\n  primary-fixed: '#dae2fd'\\n  primary-fixed-dim: '#bec6e0'\\n  on-primary-fixed: '#131b2e'\\n  on-primary-fixed-variant: '#3f465c'\\n  secondary-fixed: '#62fae3'\\n  secondary-fixed-dim: '#3cddc7'\\n  on-secondary-fixed: '#00201c'\\n  on-secondary-fixed-variant: '#005047'\\n  tertiary-fixed: '#e0e3e5'\\n  tertiary-fixed-dim: '#c4c7c9'\\n  on-tertiary-fixed: '#191c1e'\\n  on-tertiary-fixed-variant: '#444749'\\n  background: '#f8f9ff'\\n  on-background: '#0b1c30'\\n  surface-variant: '#d3e4fe'\\ntypography:\\n  headline-xl:\\n    fontFamily: Inter\\n    fontSize: 48px\\n    fontWeight: '700'\\n    lineHeight: '1.1'\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: Inter\\n    fontSize: 32px\\n    fontWeight: '600'\\n    lineHeight: '1.2'\\n    letterSpacing: -0.01em\\n  headline-lg-mobile:\\n    fontFamily: Inter\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: '1.2'\\n  headline-md:\\n    fontFamily: Inter\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: '1.3'\\n  body-lg:\\n    fontFamily: Inter\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: '1.6'\\n  body-md:\\n    fontFamily: Inter\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: '1.6'\\n  label-md:\\n    fontFamily: Inter\\n    fontSize: 14px\\n    fontWeight: '500'\\n    lineHeight: '1.2'\\n    letterSpacing: 0.01em\\n  label-sm:\\n    fontFamily: Inter\\n    fontSize: 12px\\n    fontWeight: '600'\\n    lineHeight: '1.2'\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  base: 8px\\n  xs: 4px\\n  sm: 12px\\n  md: 24px\\n  lg: 48px\\n  xl: 80px\\n  gutter: 24px\\n  margin: 32px\\n---\\n\\n## Brand & Style\\n\\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \\n\\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \\\"clinical\\\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\\n\\n## Colors\\n\\nThe palette is rooted in medical stability and digital freshness.\\n\\n- **Primary (Deep Medical Blue):** Used for typography, high-priority actions, and brand identification. It provides the necessary contrast and authoritative grounding for the system.\\n- **Secondary (Soft Teal):** Represents health, vitality, and healing. Used for success states, active indicators, and secondary buttons.\\n- **Tertiary (Clean White/Mist):** The base for glass surfaces and backgrounds, ensuring the UI remains bright and legible.\\n- **Neutral (Slate):** Handles supporting text, borders, and disabled states.\\n\\nGlass effect backgrounds should utilize a 70-85% opacity version of the background color with a saturation boost to ensure the blur feels \\\"alive.\\\"\\n\\n## Typography\\n\\nThe design system utilizes **Inter** for all applications. It was chosen for its exceptional legibility in medical data contexts and its neutral, systematic character.\\n\\n- **Headlines:** Use tighter letter spacing and heavier weights to create a strong hierarchy.\\n- **Body Text:** Generous line heights are maintained to ensure ease of reading for complex medical information.\\n- **Labels:** Used for metadata, button text, and micro-copy, often employing a slightly heavier weight to maintain visibility against glass surfaces.\\n\\n## Layout & Spacing\\n\\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \\n\\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\\n- **Margins:** Desktop layouts utilize 32px external margins to give the \\\"glass\\\" containers breathing room.\\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \\\"floating\\\" clusters to emphasize the translucency of the materials.\\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\\n\\n## Elevation & Depth\\n\\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\\n\\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\\n3.  **Outlines:** \\\"Inner-glow\\\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \\\"weight.\\\"\\n\\n## Shapes\\n\\nThe shape language is **Rounded (Level 2)**. \\n\\n- **Cards/Panels:** Use 1rem (16px) corner radius to evoke a soft, approachable feel.\\n- **Interactive Elements:** Buttons and input fields follow the 0.5rem (8px) base radius.\\n- **Containers:** Large background sections or page wrappers use 1.5rem (24px) to create a \\\"nesting\\\" effect that feels intentional and high-end. \\nAvoid sharp corners entirely to maintain the \\\"organic healthcare\\\" aesthetic.\\n\\n## Components\\n\\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\\n- **Chips/Badges:** Used for status indicators (e.g., \\\"Confirmed,\\\" \\\"Pending\\\"). They use highly desaturated versions of the status color with high-saturation text for readability.\\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\\n- **Health-Specific Components:** \\n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0f172a\",\"overrideSecondaryColor\":\"#2dd4bf\",\"overrideTertiaryColor\":\"#f8fafc\",\"overrideNeutralColor\":\"#64748b\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.6\"},\"body-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.6\"},\"headline-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"Inter\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\"},\"headline-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.3\"},\"headline-xl\":{\"fontFamily\":\"Inter\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"1.1\",\"letterSpacing\":\"-0.02em\"},\"label-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"0.01em\"},\"label-sm\":{\"fontFamily\":\"Inter\",\"fontSize\":\"12px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\"}},\"spacing\":{\"base\":\"8px\",\"gutter\":\"24px\",\"lg\":\"48px\",\"margin\":\"32px\",\"md\":\"24px\",\"sm\":\"12px\",\"xl\":\"80px\",\"xs\":\"4px\"},\"headlineFontFamily\":\"Inter\",\"bodyFontFamily\":\"Inter\",\"labelFontFamily\":\"Inter\"}},\"version\":\"1\"}}],\"theme\":{}}},{\"text\":\"I've designed a premium healthcare login page for Aura Health, featuring a modern glassmorphism aesthetic.\\n\\n### Design Highlights:\\n- **Glassmorphism Aesthetic**: The login form is housed in a frosted glass container with a subtle backdrop blur and thin borders, creating a sophisticated, high-end feel.\\n- **Medical Palette**: I used a clean, trustworthy color scheme of deep blues and soft teals, grounded in the new Aura Health design system.\\n- **Visual Hierarchy**: The primary \\\"Sign In\\\" button stands out with a vibrant blue, while secondary actions like \\\"Forgot password?\\\" and \\\"Create an account\\\" are clearly positioned for ease of use.\\n- **Modern Background**: The screen uses a soft, professional gradient background that complements the glass effects without distracting from the login process.\\n\\nHow does this look to you? I can refine the glass effects, adjust the color intensity, or add additional login options like biometric authentication if you'd like.\"},{\"suggestion\":\"Add biometric login options\"},{\"suggestion\":\"Make the glass effect more intense\"},{\"suggestion\":\"Try a dark mode version\"}]}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "outputComponents": [
+        {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "Aura Health",
+              "styleGuidelines": "## Brand & Style\n\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \n\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \"clinical\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \n\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\n- **Margins:** Desktop layouts utilize 32px external margins to give the \"glass\" containers breathing room.\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \"floating\" clusters to emphasize the translucency of the materials.\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\n\n## Elevation & Depth\n\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\n\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\n3.  **Outlines:** \"Inner-glow\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \"weight.\"\n\n## Components\n\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\n- **Chips/Badges:** Used for status indicators (e.g., \"Confirmed,\" \"Pending\"). They use highly desaturated versions of the status color with high-saturation text for readability.\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\n- **Health-Specific Components:** \n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.",
+              "theme": {
+                "bodyFont": "INTER",
+                "bodyFontFamily": "Inter",
+                "colorMode": "LIGHT",
+                "colorVariant": "FIDELITY",
+                "customColor": "#0f172a",
+                "designMd": "---\nname: Aura Health\ncolors:\n  surface: '#f8f9ff'\n  surface-dim: '#cbdbf5'\n  surface-bright: '#f8f9ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#eff4ff'\n  surface-container: '#e5eeff'\n  surface-container-high: '#dce9ff'\n  surface-container-highest: '#d3e4fe'\n  on-surface: '#0b1c30'\n  on-surface-variant: '#45464d'\n  inverse-surface: '#213145'\n  inverse-on-surface: '#eaf1ff'\n  outline: '#76777d'\n  outline-variant: '#c6c6cd'\n  surface-tint: '#565e74'\n  primary: '#000000'\n  on-primary: '#ffffff'\n  primary-container: '#131b2e'\n  on-primary-container: '#7c839b'\n  inverse-primary: '#bec6e0'\n  secondary: '#006b5f'\n  on-secondary: '#ffffff'\n  secondary-container: '#62fae3'\n  on-secondary-container: '#007165'\n  tertiary: '#000000'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#191c1e'\n  on-tertiary-container: '#818486'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#dae2fd'\n  primary-fixed-dim: '#bec6e0'\n  on-primary-fixed: '#131b2e'\n  on-primary-fixed-variant: '#3f465c'\n  secondary-fixed: '#62fae3'\n  secondary-fixed-dim: '#3cddc7'\n  on-secondary-fixed: '#00201c'\n  on-secondary-fixed-variant: '#005047'\n  tertiary-fixed: '#e0e3e5'\n  tertiary-fixed-dim: '#c4c7c9'\n  on-tertiary-fixed: '#191c1e'\n  on-tertiary-fixed-variant: '#444749'\n  background: '#f8f9ff'\n  on-background: '#0b1c30'\n  surface-variant: '#d3e4fe'\ntypography:\n  headline-xl:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: '1.1'\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: '1.2'\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: '1.2'\n  headline-md:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: '1.3'\n  body-lg:\n    fontFamily: Inter\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  label-md:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: '1.2'\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: '1.2'\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  xs: 4px\n  sm: 12px\n  md: 24px\n  lg: 48px\n  xl: 80px\n  gutter: 24px\n  margin: 32px\n---\n\n## Brand & Style\n\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \n\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \"clinical\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\n\n## Colors\n\nThe palette is rooted in medical stability and digital freshness.\n\n- **Primary (Deep Medical Blue):** Used for typography, high-priority actions, and brand identification. It provides the necessary contrast and authoritative grounding for the system.\n- **Secondary (Soft Teal):** Represents health, vitality, and healing. Used for success states, active indicators, and secondary buttons.\n- **Tertiary (Clean White/Mist):** The base for glass surfaces and backgrounds, ensuring the UI remains bright and legible.\n- **Neutral (Slate):** Handles supporting text, borders, and disabled states.\n\nGlass effect backgrounds should utilize a 70-85% opacity version of the background color with a saturation boost to ensure the blur feels \"alive.\"\n\n## Typography\n\nThe design system utilizes **Inter** for all applications. It was chosen for its exceptional legibility in medical data contexts and its neutral, systematic character.\n\n- **Headlines:** Use tighter letter spacing and heavier weights to create a strong hierarchy.\n- **Body Text:** Generous line heights are maintained to ensure ease of reading for complex medical information.\n- **Labels:** Used for metadata, button text, and micro-copy, often employing a slightly heavier weight to maintain visibility against glass surfaces.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \n\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\n- **Margins:** Desktop layouts utilize 32px external margins to give the \"glass\" containers breathing room.\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \"floating\" clusters to emphasize the translucency of the materials.\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\n\n## Elevation & Depth\n\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\n\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\n3.  **Outlines:** \"Inner-glow\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \"weight.\"\n\n## Shapes\n\nThe shape language is **Rounded (Level 2)**. \n\n- **Cards/Panels:** Use 1rem (16px) corner radius to evoke a soft, approachable feel.\n- **Interactive Elements:** Buttons and input fields follow the 0.5rem (8px) base radius.\n- **Containers:** Large background sections or page wrappers use 1.5rem (24px) to create a \"nesting\" effect that feels intentional and high-end. \nAvoid sharp corners entirely to maintain the \"organic healthcare\" aesthetic.\n\n## Components\n\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\n- **Chips/Badges:** Used for status indicators (e.g., \"Confirmed,\" \"Pending\"). They use highly desaturated versions of the status color with high-saturation text for readability.\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\n- **Health-Specific Components:** \n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.",
+                "font": "INTER",
+                "headlineFont": "INTER",
+                "headlineFontFamily": "Inter",
+                "labelFont": "INTER",
+                "labelFontFamily": "Inter",
+                "namedColors": {
+                  "background": "#f8f9ff",
+                  "error": "#ba1a1a",
+                  "error_container": "#ffdad6",
+                  "inverse_on_surface": "#eaf1ff",
+                  "inverse_primary": "#bec6e0",
+                  "inverse_surface": "#213145",
+                  "on_background": "#0b1c30",
+                  "on_error": "#ffffff",
+                  "on_error_container": "#93000a",
+                  "on_primary": "#ffffff",
+                  "on_primary_container": "#7c839b",
+                  "on_primary_fixed": "#131b2e",
+                  "on_primary_fixed_variant": "#3f465c",
+                  "on_secondary": "#ffffff",
+                  "on_secondary_container": "#007165",
+                  "on_secondary_fixed": "#00201c",
+                  "on_secondary_fixed_variant": "#005047",
+                  "on_surface": "#0b1c30",
+                  "on_surface_variant": "#45464d",
+                  "on_tertiary": "#ffffff",
+                  "on_tertiary_container": "#818486",
+                  "on_tertiary_fixed": "#191c1e",
+                  "on_tertiary_fixed_variant": "#444749",
+                  "outline": "#76777d",
+                  "outline_variant": "#c6c6cd",
+                  "primary": "#000000",
+                  "primary_container": "#131b2e",
+                  "primary_fixed": "#dae2fd",
+                  "primary_fixed_dim": "#bec6e0",
+                  "secondary": "#006b5f",
+                  "secondary_container": "#62fae3",
+                  "secondary_fixed": "#62fae3",
+                  "secondary_fixed_dim": "#3cddc7",
+                  "surface": "#f8f9ff",
+                  "surface_bright": "#f8f9ff",
+                  "surface_container": "#e5eeff",
+                  "surface_container_high": "#dce9ff",
+                  "surface_container_highest": "#d3e4fe",
+                  "surface_container_low": "#eff4ff",
+                  "surface_container_lowest": "#ffffff",
+                  "surface_dim": "#cbdbf5",
+                  "surface_tint": "#565e74",
+                  "surface_variant": "#d3e4fe",
+                  "tertiary": "#000000",
+                  "tertiary_container": "#191c1e",
+                  "tertiary_fixed": "#e0e3e5",
+                  "tertiary_fixed_dim": "#c4c7c9"
+                },
+                "overrideNeutralColor": "#64748b",
+                "overridePrimaryColor": "#0f172a",
+                "overrideSecondaryColor": "#2dd4bf",
+                "overrideTertiaryColor": "#f8fafc",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "base": "8px",
+                  "gutter": "24px",
+                  "lg": "48px",
+                  "margin": "32px",
+                  "md": "24px",
+                  "sm": "12px",
+                  "xl": "80px",
+                  "xs": "4px"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-lg": {
+                    "fontFamily": "Inter",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "1.6"
+                  },
+                  "body-md": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "1.6"
+                  },
+                  "headline-lg": {
+                    "fontFamily": "Inter",
+                    "fontSize": "32px",
+                    "fontWeight": "600",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "1.2"
+                  },
+                  "headline-lg-mobile": {
+                    "fontFamily": "Inter",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "1.2"
+                  },
+                  "headline-md": {
+                    "fontFamily": "Inter",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "1.3"
+                  },
+                  "headline-xl": {
+                    "fontFamily": "Inter",
+                    "fontSize": "48px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "1.1"
+                  },
+                  "label-md": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.01em",
+                    "lineHeight": "1.2"
+                  },
+                  "label-sm": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "1.2"
+                  }
+                }
+              }
+            },
+            "name": "assets/567d13b676eb4c71bef2b22cb4943021",
+            "version": "1"
+          }
+        },
+        {
+          "design": {
+            "screens": [
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "Aura Health",
+                    "styleGuidelines": "## Brand & Style\n\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \n\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \"clinical\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \n\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\n- **Margins:** Desktop layouts utilize 32px external margins to give the \"glass\" containers breathing room.\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \"floating\" clusters to emphasize the translucency of the materials.\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\n\n## Elevation & Depth\n\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\n\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\n3.  **Outlines:** \"Inner-glow\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \"weight.\"\n\n## Components\n\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\n- **Chips/Badges:** Used for status indicators (e.g., \"Confirmed,\" \"Pending\"). They use highly desaturated versions of the status color with high-saturation text for readability.\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\n- **Health-Specific Components:** \n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.",
+                    "theme": {
+                      "bodyFont": "INTER",
+                      "bodyFontFamily": "Inter",
+                      "colorMode": "LIGHT",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#0f172a",
+                      "designMd": "---\nname: Aura Health\ncolors:\n  surface: '#f8f9ff'\n  surface-dim: '#cbdbf5'\n  surface-bright: '#f8f9ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#eff4ff'\n  surface-container: '#e5eeff'\n  surface-container-high: '#dce9ff'\n  surface-container-highest: '#d3e4fe'\n  on-surface: '#0b1c30'\n  on-surface-variant: '#45464d'\n  inverse-surface: '#213145'\n  inverse-on-surface: '#eaf1ff'\n  outline: '#76777d'\n  outline-variant: '#c6c6cd'\n  surface-tint: '#565e74'\n  primary: '#000000'\n  on-primary: '#ffffff'\n  primary-container: '#131b2e'\n  on-primary-container: '#7c839b'\n  inverse-primary: '#bec6e0'\n  secondary: '#006b5f'\n  on-secondary: '#ffffff'\n  secondary-container: '#62fae3'\n  on-secondary-container: '#007165'\n  tertiary: '#000000'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#191c1e'\n  on-tertiary-container: '#818486'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#dae2fd'\n  primary-fixed-dim: '#bec6e0'\n  on-primary-fixed: '#131b2e'\n  on-primary-fixed-variant: '#3f465c'\n  secondary-fixed: '#62fae3'\n  secondary-fixed-dim: '#3cddc7'\n  on-secondary-fixed: '#00201c'\n  on-secondary-fixed-variant: '#005047'\n  tertiary-fixed: '#e0e3e5'\n  tertiary-fixed-dim: '#c4c7c9'\n  on-tertiary-fixed: '#191c1e'\n  on-tertiary-fixed-variant: '#444749'\n  background: '#f8f9ff'\n  on-background: '#0b1c30'\n  surface-variant: '#d3e4fe'\ntypography:\n  headline-xl:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: '1.1'\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: '1.2'\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: '1.2'\n  headline-md:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: '1.3'\n  body-lg:\n    fontFamily: Inter\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  body-md:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  label-md:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: '1.2'\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: '1.2'\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  xs: 4px\n  sm: 12px\n  md: 24px\n  lg: 48px\n  xl: 80px\n  gutter: 24px\n  margin: 32px\n---\n\n## Brand & Style\n\nThis design system is built for premium healthcare environments where clarity meets comfort. The brand personality is authoritative yet empathetic, positioning the product as a cutting-edge medical partner. \n\nThe aesthetic style is **Modern Glassmorphism**. By utilizing translucent layers, frosted glass effects, and vibrant background blurs, the UI feels airy and sophisticated. This approach reduces the \"clinical\" coldness of traditional healthcare apps, replacing it with a sense of light, space, and transparency. It targets a discerning audience\u2014patients and clinicians who value precision, modernity, and a calm user experience.\n\n## Colors\n\nThe palette is rooted in medical stability and digital freshness.\n\n- **Primary (Deep Medical Blue):** Used for typography, high-priority actions, and brand identification. It provides the necessary contrast and authoritative grounding for the system.\n- **Secondary (Soft Teal):** Represents health, vitality, and healing. Used for success states, active indicators, and secondary buttons.\n- **Tertiary (Clean White/Mist):** The base for glass surfaces and backgrounds, ensuring the UI remains bright and legible.\n- **Neutral (Slate):** Handles supporting text, borders, and disabled states.\n\nGlass effect backgrounds should utilize a 70-85% opacity version of the background color with a saturation boost to ensure the blur feels \"alive.\"\n\n## Typography\n\nThe design system utilizes **Inter** for all applications. It was chosen for its exceptional legibility in medical data contexts and its neutral, systematic character.\n\n- **Headlines:** Use tighter letter spacing and heavier weights to create a strong hierarchy.\n- **Body Text:** Generous line heights are maintained to ensure ease of reading for complex medical information.\n- **Labels:** Used for metadata, button text, and micro-copy, often employing a slightly heavier weight to maintain visibility against glass surfaces.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with a 12-column structure for desktop and a 4-column structure for mobile. \n\n- **Spacing Rhythm:** Based on an 8px baseline grid to ensure mathematical harmony between elements.\n- **Margins:** Desktop layouts utilize 32px external margins to give the \"glass\" containers breathing room.\n- **Depth in Layout:** Elements are often overlapped slightly or arranged in \"floating\" clusters to emphasize the translucency of the materials.\n- **Reflow:** On mobile devices, glass panels expand to fill the width (subtracting 16px margins) to maximize the reading area for patient data.\n\n## Elevation & Depth\n\nDepth is the core of this system, achieved through **layered glassmorphism** rather than traditional solid shadows.\n\n1.  **Backdrop Blur:** Primary containers must use a `20px` to `40px` backdrop-filter blur.\n2.  **Surfaces:** Backgrounds are semi-transparent white (e.g., `rgba(255, 255, 255, 0.7)`).\n3.  **Outlines:** \"Inner-glow\" borders are required. Use a `1px` solid border with a very low opacity (10-15%) white or primary blue to define the edges of the glass.\n4.  **Shadows:** Use extremely soft, long-range ambient shadows (e.g., `box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05)`) to lift the panels off the background without adding visual \"weight.\"\n\n## Shapes\n\nThe shape language is **Rounded (Level 2)**. \n\n- **Cards/Panels:** Use 1rem (16px) corner radius to evoke a soft, approachable feel.\n- **Interactive Elements:** Buttons and input fields follow the 0.5rem (8px) base radius.\n- **Containers:** Large background sections or page wrappers use 1.5rem (24px) to create a \"nesting\" effect that feels intentional and high-end. \nAvoid sharp corners entirely to maintain the \"organic healthcare\" aesthetic.\n\n## Components\n\n- **Buttons:** Primary buttons are solid Deep Medical Blue with high-contrast white text. Secondary buttons use a glass effect with a Teal border and Teal text.\n- **Input Fields:** Semi-transparent white backgrounds with a subtle 1px slate-blue border. On focus, the border transitions to Teal with a soft outer glow.\n- **Cards:** The hallmark of the system. Every card is a glass panel with a 1px inner stroke and a backdrop blur. Headers within cards should be separated by a subtle 1px divider.\n- **Chips/Badges:** Used for status indicators (e.g., \"Confirmed,\" \"Pending\"). They use highly desaturated versions of the status color with high-saturation text for readability.\n- **Lists:** Rows are separated by space rather than lines, or by very faint 1px dividers that don't span the full width of the container.\n- **Health-Specific Components:** \n    - **Vitals Monitors:** Large-format typography paired with glass-style sparkline charts.\n    - **Progress Rings:** Used for health goals, utilizing the Teal secondary color for the active path and a translucent track.",
+                      "font": "INTER",
+                      "headlineFont": "INTER",
+                      "headlineFontFamily": "Inter",
+                      "labelFont": "INTER",
+                      "labelFontFamily": "Inter",
+                      "namedColors": {
+                        "background": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "error_container": "#ffdad6",
+                        "inverse_on_surface": "#eaf1ff",
+                        "inverse_primary": "#bec6e0",
+                        "inverse_surface": "#213145",
+                        "on_background": "#0b1c30",
+                        "on_error": "#ffffff",
+                        "on_error_container": "#93000a",
+                        "on_primary": "#ffffff",
+                        "on_primary_container": "#7c839b",
+                        "on_primary_fixed": "#131b2e",
+                        "on_primary_fixed_variant": "#3f465c",
+                        "on_secondary": "#ffffff",
+                        "on_secondary_container": "#007165",
+                        "on_secondary_fixed": "#00201c",
+                        "on_secondary_fixed_variant": "#005047",
+                        "on_surface": "#0b1c30",
+                        "on_surface_variant": "#45464d",
+                        "on_tertiary": "#ffffff",
+                        "on_tertiary_container": "#818486",
+                        "on_tertiary_fixed": "#191c1e",
+                        "on_tertiary_fixed_variant": "#444749",
+                        "outline": "#76777d",
+                        "outline_variant": "#c6c6cd",
+                        "primary": "#000000",
+                        "primary_container": "#131b2e",
+                        "primary_fixed": "#dae2fd",
+                        "primary_fixed_dim": "#bec6e0",
+                        "secondary": "#006b5f",
+                        "secondary_container": "#62fae3",
+                        "secondary_fixed": "#62fae3",
+                        "secondary_fixed_dim": "#3cddc7",
+                        "surface": "#f8f9ff",
+                        "surface_bright": "#f8f9ff",
+                        "surface_container": "#e5eeff",
+                        "surface_container_high": "#dce9ff",
+                        "surface_container_highest": "#d3e4fe",
+                        "surface_container_low": "#eff4ff",
+                        "surface_container_lowest": "#ffffff",
+                        "surface_dim": "#cbdbf5",
+                        "surface_tint": "#565e74",
+                        "surface_variant": "#d3e4fe",
+                        "tertiary": "#000000",
+                        "tertiary_container": "#191c1e",
+                        "tertiary_fixed": "#e0e3e5",
+                        "tertiary_fixed_dim": "#c4c7c9"
+                      },
+                      "overrideNeutralColor": "#64748b",
+                      "overridePrimaryColor": "#0f172a",
+                      "overrideSecondaryColor": "#2dd4bf",
+                      "overrideTertiaryColor": "#f8fafc",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "base": "8px",
+                        "gutter": "24px",
+                        "lg": "48px",
+                        "margin": "32px",
+                        "md": "24px",
+                        "sm": "12px",
+                        "xl": "80px",
+                        "xs": "4px"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-lg": {
+                          "fontFamily": "Inter",
+                          "fontSize": "18px",
+                          "fontWeight": "400",
+                          "lineHeight": "1.6"
+                        },
+                        "body-md": {
+                          "fontFamily": "Inter",
+                          "fontSize": "16px",
+                          "fontWeight": "400",
+                          "lineHeight": "1.6"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "Inter",
+                          "fontSize": "32px",
+                          "fontWeight": "600",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "1.2"
+                        },
+                        "headline-lg-mobile": {
+                          "fontFamily": "Inter",
+                          "fontSize": "24px",
+                          "fontWeight": "600",
+                          "lineHeight": "1.2"
+                        },
+                        "headline-md": {
+                          "fontFamily": "Inter",
+                          "fontSize": "24px",
+                          "fontWeight": "600",
+                          "lineHeight": "1.3"
+                        },
+                        "headline-xl": {
+                          "fontFamily": "Inter",
+                          "fontSize": "48px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "1.1"
+                        },
+                        "label-md": {
+                          "fontFamily": "Inter",
+                          "fontSize": "14px",
+                          "fontWeight": "500",
+                          "letterSpacing": "0.01em",
+                          "lineHeight": "1.2"
+                        },
+                        "label-sm": {
+                          "fontFamily": "Inter",
+                          "fontSize": "12px",
+                          "fontWeight": "600",
+                          "lineHeight": "1.2"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/567d13b676eb4c71bef2b22cb4943021",
+                  "version": "1"
+                },
+                "deviceType": "MOBILE",
+                "generatedBy": "figaro_agent",
+                "height": "1768",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzVlMGM1YjhhMGVlMDRiMjBhYTE3MGY3NDY5ZTI2NDVlEgsSBxCw5f3lvgsYAZIBJAoKcHJvamVjdF9pZBIWQhQxMzUyNTAxOTMwODMxODI0MjcwNQ&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/13525019308318242705/files/6f6890c2d6e04b18a3dc4260b6ebd7d6"
+                },
+                "id": "beef0aa758ff4800ac1ed2e6243faeed",
+                "name": "projects/13525019308318242705/screens/beef0aa758ff4800ac1ed2e6243faeed",
+                "prompt": "Create a premium healthcare login page with a modern glassmorphism aesthetic. \nThe screen should feature:\n- A soft, blurred medical-themed background (abstract medical imagery or soft blue/teal gradients).\n- A central glass card (frosted glass effect with backdrop-blur, thin white border, and soft shadow).\n- Clear branding/logo at the top of the card.\n- Input fields for 'Email' and 'Password' with a consistent glass style.\n- A primary 'Sign In' button with a vibrant healthcare blue color.\n- 'Forgot Password?' and 'Create an Account' links.\n- High-end typography using the Aura Health design system.",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLsRjb56uNxtuH_MRyf-GEc007EFrKY5RR2AMyZcJ4DRjWIskz0O8LmZgpJivv7t_S6nvrn5FVLgN7WSM-s_4Q58D_bueO7YctdG87fb2sImEcAP9pyxW5rS7QiBafQko8_ifR_h__5BZA7SRoN4F9ZdTOu83gniweekWTlqiL4jn3bm5N26dHbsJHzCGJ3rafYVmhzguiX681WSWbR9IhBe4ivpouJTLcJjgniJ-FC5INwh5ceryJBRsrTD",
+                  "name": "projects/13525019308318242705/files/6ecabad8362e44bca2908e9469e5f7d5"
+                },
+                "theme": {
+                  "bodyFont": "INTER",
+                  "bodyFontFamily": "Inter",
+                  "colorMode": "LIGHT",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#0f172a",
+                  "font": "INTER",
+                  "headlineFont": "INTER",
+                  "headlineFontFamily": "Inter",
+                  "labelFont": "INTER",
+                  "labelFontFamily": "Inter",
+                  "namedColors": {
+                    "background": "#f8f9ff",
+                    "error": "#ba1a1a",
+                    "error_container": "#ffdad6",
+                    "inverse_on_surface": "#eaf1ff",
+                    "inverse_primary": "#bec6e0",
+                    "inverse_surface": "#213145",
+                    "on_background": "#0b1c30",
+                    "on_error": "#ffffff",
+                    "on_error_container": "#93000a",
+                    "on_primary": "#ffffff",
+                    "on_primary_container": "#7c839b",
+                    "on_primary_fixed": "#131b2e",
+                    "on_primary_fixed_variant": "#3f465c",
+                    "on_secondary": "#ffffff",
+                    "on_secondary_container": "#007165",
+                    "on_secondary_fixed": "#00201c",
+                    "on_secondary_fixed_variant": "#005047",
+                    "on_surface": "#0b1c30",
+                    "on_surface_variant": "#45464d",
+                    "on_tertiary": "#ffffff",
+                    "on_tertiary_container": "#818486",
+                    "on_tertiary_fixed": "#191c1e",
+                    "on_tertiary_fixed_variant": "#444749",
+                    "outline": "#76777d",
+                    "outline_variant": "#c6c6cd",
+                    "primary": "#000000",
+                    "primary_container": "#131b2e",
+                    "primary_fixed": "#dae2fd",
+                    "primary_fixed_dim": "#bec6e0",
+                    "secondary": "#006b5f",
+                    "secondary_container": "#62fae3",
+                    "secondary_fixed": "#62fae3",
+                    "secondary_fixed_dim": "#3cddc7",
+                    "surface": "#f8f9ff",
+                    "surface_bright": "#f8f9ff",
+                    "surface_container": "#e5eeff",
+                    "surface_container_high": "#dce9ff",
+                    "surface_container_highest": "#d3e4fe",
+                    "surface_container_low": "#eff4ff",
+                    "surface_container_lowest": "#ffffff",
+                    "surface_dim": "#cbdbf5",
+                    "surface_tint": "#565e74",
+                    "surface_variant": "#d3e4fe",
+                    "tertiary": "#000000",
+                    "tertiary_container": "#191c1e",
+                    "tertiary_fixed": "#e0e3e5",
+                    "tertiary_fixed_dim": "#c4c7c9"
+                  },
+                  "overrideNeutralColor": "#64748b",
+                  "overridePrimaryColor": "#0f172a",
+                  "overrideSecondaryColor": "#2dd4bf",
+                  "overrideTertiaryColor": "#f8fafc",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "base": "8px",
+                    "gutter": "24px",
+                    "lg": "48px",
+                    "margin": "32px",
+                    "md": "24px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "xs": "4px"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-lg": {
+                      "fontFamily": "Inter",
+                      "fontSize": "18px",
+                      "fontWeight": "400",
+                      "lineHeight": "1.6"
+                    },
+                    "body-md": {
+                      "fontFamily": "Inter",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "1.6"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "Inter",
+                      "fontSize": "32px",
+                      "fontWeight": "600",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "1.2"
+                    },
+                    "headline-lg-mobile": {
+                      "fontFamily": "Inter",
+                      "fontSize": "24px",
+                      "fontWeight": "600",
+                      "lineHeight": "1.2"
+                    },
+                    "headline-md": {
+                      "fontFamily": "Inter",
+                      "fontSize": "24px",
+                      "fontWeight": "600",
+                      "lineHeight": "1.3"
+                    },
+                    "headline-xl": {
+                      "fontFamily": "Inter",
+                      "fontSize": "48px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "1.1"
+                    },
+                    "label-md": {
+                      "fontFamily": "Inter",
+                      "fontSize": "14px",
+                      "fontWeight": "500",
+                      "letterSpacing": "0.01em",
+                      "lineHeight": "1.2"
+                    },
+                    "label-sm": {
+                      "fontFamily": "Inter",
+                      "fontSize": "12px",
+                      "fontWeight": "600",
+                      "lineHeight": "1.2"
+                    }
+                  }
+                },
+                "title": "Aura Health Login",
+                "width": "780"
+              }
+            ],
+            "theme": {}
+          }
+        },
+        {
+          "text": "I've designed a premium healthcare login page for Aura Health, featuring a modern glassmorphism aesthetic.\n\n### Design Highlights:\n- **Glassmorphism Aesthetic**: The login form is housed in a frosted glass container with a subtle backdrop blur and thin borders, creating a sophisticated, high-end feel.\n- **Medical Palette**: I used a clean, trustworthy color scheme of deep blues and soft teals, grounded in the new Aura Health design system.\n- **Visual Hierarchy**: The primary \"Sign In\" button stands out with a vibrant blue, while secondary actions like \"Forgot password?\" and \"Create an account\" are clearly positioned for ease of use.\n- **Modern Background**: The screen uses a soft, professional gradient background that complements the glass effects without distracting from the login process.\n\nHow does this look to you? I can refine the glass effects, adjust the color intensity, or add additional login options like biometric authentication if you'd like."
+        },
+        {
+          "suggestion": "Add biometric login options"
+        },
+        {
+          "suggestion": "Make the glass effect more intense"
+        },
+        {
+          "suggestion": "Try a dark mode version"
+        }
+      ],
+      "projectId": "13525019308318242705",
+      "sessionId": "12852692762260709187"
+    }
+  }
+}
